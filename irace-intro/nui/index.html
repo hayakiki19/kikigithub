@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Project iRace - Intro</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="overlay" class="hidden">
+        <!-- Animated background effects -->
+        <div class="bg-effects">
+            <div class="speed-lines"></div>
+            <div class="glow-top"></div>
+            <div class="glow-bottom"></div>
+        </div>
+
+        <!-- Top bar -->
+        <div class="top-bar">
+            <div class="server-name">
+                <div class="logo-container">
+                    <span class="irace-badge">iRACE</span>
+                    <div class="logo-glow"></div>
+                </div>
+                <div class="server-text">
+                    <span id="serverName">PROJECT iRACE</span>
+                    <span class="server-tagline">STREET RACING REDEFINED</span>
+                </div>
+            </div>
+            <div class="location-info">
+                <span class="location-label">LOCATION</span>
+                <span id="locationName" class="location-name">-</span>
+                <span id="locationCounter" class="location-counter">1 / 6</span>
+            </div>
+        </div>
+
+        <!-- Subtitle area -->
+        <div class="subtitle-area">
+            <div id="subtitleContainer" class="subtitle-container">
+                <div class="subtitle-decorator left">
+                    <div class="dec-line"></div>
+                    <div class="dec-dot"></div>
+                </div>
+                <div class="subtitle-content">
+                    <p id="subtitleText" class="subtitle-text"></p>
+                </div>
+                <div class="subtitle-decorator right">
+                    <div class="dec-dot"></div>
+                    <div class="dec-line"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="bottom-bar">
+            <div class="controls-left">
+                <div class="controls-stack">
+                    <button id="nextBtn" class="control-btn next-btn">
+                        <span class="key-hint">ENTER</span>
+                        <span class="btn-text">NEXT SCENE</span>
+                        <div class="btn-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 18l6-6-6-6"/>
+                            </svg>
+                        </div>
+                    </button>
+                    <button id="skipBtn" class="control-btn skip-btn">
+                        <span class="key-hint">BACKSPACE</span>
+                        <span class="btn-text">SKIP INTRO</span>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="progress-section">
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill"></div>
+                    <div class="progress-glow"></div>
+                </div>
+                <div class="progress-dots">
+                    <span id="progressDots"></span>
+                </div>
+            </div>
+            
+            <div class="controls-right">
+                <!-- Empty for balance -->
+            </div>
+        </div>
+
+        <!-- Corner decorations -->
+        <div class="corner corner-tl">
+            <svg viewBox="0 0 60 60"><path d="M0 60 L0 20 L5 15 L5 5 L15 5 L20 0 L60 0" fill="none" stroke="currentColor"/></svg>
+        </div>
+        <div class="corner corner-tr">
+            <svg viewBox="0 0 60 60"><path d="M60 60 L60 20 L55 15 L55 5 L45 5 L40 0 L0 0" fill="none" stroke="currentColor"/></svg>
+        </div>
+        <div class="corner corner-bl">
+            <svg viewBox="0 0 60 60"><path d="M0 0 L0 40 L5 45 L5 55 L15 55 L20 60 L60 60" fill="none" stroke="currentColor"/></svg>
+        </div>
+        <div class="corner corner-br">
+            <svg viewBox="0 0 60 60"><path d="M60 0 L60 40 L55 45 L55 55 L45 55 L40 60 L0 60" fill="none" stroke="currentColor"/></svg>
+        </div>
+
+        <!-- Racing stripes decoration -->
+        <div class="racing-stripe stripe-left"></div>
+        <div class="racing-stripe stripe-right"></div>
+    </div>
+
+    <!-- Audio element for voiceovers -->
+    <audio id="voiceoverPlayer" preload="none"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
